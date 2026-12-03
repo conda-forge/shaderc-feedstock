@@ -1,4 +1,4 @@
-{% set version = "2026.4" %}
+{% set version = "2026.5" %}
 
 package:
   name: shaderc
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/google/shaderc/archive/v{{ version }}.tar.gz
-  sha256: f06ce5bcca94e5df7f34e115743597d0ad2e13c5fe9213c67dc8c76031241947
+  sha256: 3fc77a44b18ab866009575675fb0cfd0c2953677d78d78e99b787f898c8b0d4b
   patches:
     - patches/0001-Update-build-version-generation.patch
     - patches/0002-Update-the-location-of-SPRV-headers.patch
@@ -15,7 +15,7 @@ source:
     - patches/0005-Only-install-shared-libraries.patch
 
 build:
-  number: 1
+  number: 0
   run_exports:
     # This is kinda annoying, the SO version is not related to the version
     - {{ pin_subpackage('shaderc', max_pin='x.x') }}
